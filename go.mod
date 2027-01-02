@@ -5,7 +5,7 @@ go 1.27.1
 require (
 	github.com/twmb/franz-go v1.22.5
 	github.com/twmb/franz-go/pkg/kadm v1.20.1
-	github.com/twmb/franz-go/pkg/kfake v0.0.0-20260927044826-460b6323ec8b
+	github.com/twmb/franz-go/pkg/kfake v0.0.0-20270102061328-7f1884f99cc3
 )
 
 require (
